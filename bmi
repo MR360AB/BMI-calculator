@@ -1,0 +1,11 @@
+def calc_bmi(weight,height):
+    bmi = weight/(height**2)
+    return bmi
+
+
+weight = float(input("What's your weight?: "))
+height = float(input("Whats your height?: "))
+
+
+print(round((calc_bmi(weight,height)),1))
+
